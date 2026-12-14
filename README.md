@@ -9,6 +9,8 @@ At PayPal, I built an LLM and retrieval workflow that helped cut fraud investiga
 1. **[AgentOps AI replay](https://varkala-dev.github.io/agentops-enterprise-ai/)**: Choose **Lost write receipt** and replay the recorded approval. The LangGraph workflow resumes, retries a failed tool call, and records exactly one reservation. [Source](https://github.com/varkala-dev/agentops-enterprise-ai) · [24-case benchmark](https://github.com/varkala-dev/agentops-enterprise-ai/blob/main/benchmark.json)
 2. **[Governed Text-to-SQL demo](https://varkala-dev.github.io/governed-text-to-sql/)**: Choose **Cross-tenant wording rejected**. A question cannot override the caller’s scope, so the system abstains without running SQL. [Source](https://github.com/varkala-dev/governed-text-to-sql) · [Checks](https://github.com/varkala-dev/governed-text-to-sql/actions/workflows/ci.yml)
 
+**[Agent Trace Lab](https://github.com/varkala-dev/agent-trace-lab)** is an offline companion to AgentOps AI. It flags writes that happen before approval or after an earlier success, and points to the exact line in the synthetic trace. [Flowchart](https://github.com/varkala-dev/agent-trace-lab#how-the-audit-works) · [16 passing tests](https://github.com/varkala-dev/agent-trace-lab/actions/runs/49232848876)
+
 ## More projects
 
 - **[Reliable Tool Agent](https://github.com/varkala-dev/reliable-tool-agent)** · [Demo](https://varkala-dev.github.io/reliable-tool-agent/) · [Checks](https://github.com/varkala-dev/reliable-tool-agent/actions/workflows/ci.yml) — A smaller lab for transaction rollback and crash recovery.
